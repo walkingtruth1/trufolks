@@ -14,3 +14,6 @@ design/stitch/
 
 # v1.9 local QA sample stills (Stitch); never used for real entries
 public/qa-samples/
+
+# Local QA credentials and fixtures for staging (test accounts only; never commit)
+.qa-local/
